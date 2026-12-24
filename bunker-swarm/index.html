@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bunker Swarm prototype</title>
+<meta name="claude:search" content="Bunker Swarm is a playable browser prototype of a sci-fi layered defense game. You defend a buried bunker from drone swarms with turrets in three rings, take manual control of a turret, send cargo drones to scavenge scrap, and build underground rooms between days. Dark blueprint-style top-down map with a side panel. Tower defense, roguelike, action-miner hybrid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <main id="stage">
+    <canvas id="field" aria-label="Battlefield map"></canvas>
+    <button type="button" id="exitOverride" data-act="exitOverride" hidden>Exit override</button>
+  </main>
+  <aside id="panel">
+    <header>
+      <h1>Bunker Swarm</h1>
+      <p><span id="phase">Command Hub</span> <span id="day"></span></p>
+    </header>
+    <div id="stats" hidden>
+      <div class="stat big"><span>Scrap</span><b id="scrap">0</b></div>
+      <div class="meter"><span>Hatch</span><div class="track"><i id="hatchBar" class="hp"></i></div><em id="hatchBarText"></em></div>
+      <div class="meter"><span>Shield</span><div class="track"><i id="shieldBar" class="shield"></i></div><em id="shieldBarText"></em></div>
+      <div class="meter"><span>Core</span><div class="track"><i id="coreBar" class="core"></i></div><em id="coreBarText"></em></div>
+      <div class="trio">
+        <div class="stat"><span>Defenders</span><b id="defenders">0</b></div>
+        <div class="stat"><span>Cargo</span><b id="cargo">0</b></div>
+        <div class="stat"><span>Hostiles</span><b id="hostiles" class="hostile">0</b></div>
+      </div>
+    </div>
+    <div id="actions"></div>
+  </aside>
+  <div id="overlay" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

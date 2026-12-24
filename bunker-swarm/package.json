@@ -1,0 +1,12 @@
+{
+  "name": "bunker-swarm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bunker Swarm prototype: layered drone defense, scavenging and base building.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tools/simulate.mjs 20",
+    "sim": "node tools/simulate.mjs 10 -v"
+  }
+}
